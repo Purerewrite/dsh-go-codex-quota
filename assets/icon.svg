@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">Codex 额度助手 · 双周期</title>
+  <rect width="512" height="512" rx="118" fill="#101c33"/>
+  <g fill="none" stroke-width="44" stroke-linecap="round" transform="rotate(-90 256 256)">
+    <circle cx="256" cy="256" r="178" stroke="#253953"/>
+    <circle cx="256" cy="256" r="106" stroke="#253953"/>
+    <circle cx="256" cy="256" r="178" stroke="#54ead1" stroke-dasharray="917 202"/>
+    <circle cx="256" cy="256" r="106" stroke="#9daaff" stroke-dasharray="426 241"/>
+  </g>
+  <path d="M241 224l32 32-32 32" fill="none" stroke="#f5faff" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

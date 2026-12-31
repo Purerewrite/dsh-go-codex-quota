@@ -1,0 +1,26 @@
+{
+  "name": "dsh-go-codex-quota",
+  "version": "1.0.0",
+  "description": "Codex 额度助手 · DSH Go 原生状态条显示 5 小时和每周剩余额度、重置倒计时，支持自定义刷新。",
+  "author": "Purerewrite",
+  "repository": {"type": "git", "url": "git+https://github.com/Purerewrite/dsh-go-codex-quota.git"},
+  "homepage": "https://github.com/Purerewrite/dsh-go-codex-quota#readme",
+  "bugs": {"url": "https://github.com/Purerewrite/dsh-go-codex-quota/issues"},
+  "license": "MIT",
+  "keywords": ["dsh", "dsh-plugin", "dsh-go", "codex", "quota"],
+  "type": "module",
+  "main": "./lib/index.js",
+  "files": ["lib", "assets", "cordis.patch.yml", "README.md", "LICENSE"],
+  "scripts": {"test": "node --test"},
+  "engines": {"dsh": ">=0.3.0-alpha.1 <0.4.0-0"},
+  "dsh": {"bundle": {"patch": "./cordis.patch.yml"}},
+  "dshGo": {
+    "v": 1,
+    "title": {"zh": "Codex 额度助手", "en": "Codex Quota Monitor"},
+    "icon": "chart",
+    "contributes": {
+      "composer.strip": [{"id":"quota", "icon":"chart", "panel":"details", "backends":["*"]}],
+      "panels": [{"id":"details", "title":"Codex 额度助手", "placement":["features", "session.tab"], "backends":["*"]}]
+    }
+  }
+}
